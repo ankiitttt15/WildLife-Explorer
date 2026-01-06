@@ -1,0 +1,250 @@
+
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: black;
+    box-shadow: 0 0 12px white;
+    position: sticky;
+    top: 0;
+    /* z-index: 100; */
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: #1db954;
+}
+
+
+/* Home */
+.home{
+    height: 90vh;
+    background: url(./images/peacock.jpg) center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+}
+
+.home h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px black;
+}
+
+.home p{
+    font-size: 24px;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+/* Services */
+.services{
+    background: #111;
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+
+.services h1{
+    font-size: 50px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.service-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-cards .card{
+    background: #222;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-cards .card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 0 25px #1db954;
+}
+
+.service-cards img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-cards p{
+    padding: 15px;
+    font-size: 16px;
+}
+
+.service-cards button{
+    margin: 10px 0 20px 0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #1db954;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* About */
+.about{
+    background: linear-gradient(to right, #000, #222);
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+
+.about-box{
+    max-width: 800px;
+    margin: auto;
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.about-box h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about-box p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-box h3{
+    margin-top: 20px;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+/* Gallery */
+.gallery{
+    background: #111;
+    padding: 70px 20px;
+    color: white;
+}
+
+.gallery h1{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.gallery-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    cursor: pointer;
+}
+
+.gallery-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.gallery-card:hover img{
+    transform: scale(1.1);
+}
+
+.overlay{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    transform: translateY(100%);
+    transition: transform 0.4s;
+}
+
+.gallery-card:hover .overlay{
+    transform: translateY(0);
+}
+
+.overlay h2{
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* Footer */
+.footer{
+    background: #111;
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+    color: white;
+}
+
+.footer-card{
+    max-width: 300px;
+    margin: 20px;
+}
+
+.footer-card h3{
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.footer-card ul{
+    list-style: none;
+}
+
+.footer-card li{
+    margin-bottom: 10px;
+}
+
+.footer-card.social i{
+    font-size: 30px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-card.social i:hover{
+    color: #1db954;
+}
